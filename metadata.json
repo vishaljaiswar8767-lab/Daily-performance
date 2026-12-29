@@ -1,0 +1,6 @@
+{
+  "name": "GO Location Name",
+  "description": "Bhiwandi Metro Line 5 (Thane–Bhiwandi–Kalyan) station finder with interactive map, GPS location, search, and proposed station status details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

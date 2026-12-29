@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">GO Location Name</string>
+    <string name="brand_tagline">Bhiwandi Metro Line 5</string>
+    <string name="brand_corridor">Thane • Bhiwandi • Kalyan</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_stations">Stations</string>
+    <string name="nav_map">Map</string>
+    <string name="status_banner_title">Proposed &amp; Under Development</string>
+    <string name="status_banner_body">Metro Line 5 (Orange Line) stations are not operational yet. Use this guide to explore planned locations and distances.</string>
+    <string name="status_not_operational">Not Operational</string>
+    <string name="search_placeholder">Search stations, area, or city…</string>
+    <string name="gps_find_nearest">Use GPS to find nearest station</string>
+    <string name="gps_enable_cta">Enable GPS</string>
+    <string name="gps_refresh_cd">Refresh current GPS location</string>
+    <string name="action_navigate">Navigate</string>
+    <string name="action_view_map">View on Map</string>
+    <string name="action_share">Share</string>
+    <string name="action_copy_coords">Copy Coords</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_back">Go back</string>
+    <string name="empty_search_title">No stations match your search</string>
+    <string name="empty_search_subtitle">Try searching for Bhiwandi, Kapurbawdi, Kalyan, Phase 1, or interchange names.</string>
+    <string name="attribution_osm">© OpenStreetMap • Proposed MMRDA corridor</string>
+    <string name="map_mode_street">Street</string>
+    <string name="map_mode_schematic">Schematic</string>
+</resources>
